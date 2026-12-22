@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the version of this preliminary note that you used."
+title: "The Zero-Index Case in a Signed Sumset Conjecture"
+authors:
+  - family-names: "Ong"
+    given-names: "JunHong"
+version: "0.1.0"
+repository-code: "https://github.com/junhong128/bajnok-matzke-signed-sumset-boundary-note"
